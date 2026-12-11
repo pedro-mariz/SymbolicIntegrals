@@ -1,0 +1,4 @@
+name = "SymbolicIntegrals"
+uuid = "6fddaea3-964f-47a6-82f9-052defe89477"
+version = "0.1.0"
+authors = ["Pedro Carvalho <pedro.carvalho@fiberwork.net>"]
